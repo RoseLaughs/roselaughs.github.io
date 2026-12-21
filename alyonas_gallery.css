@@ -1,17 +1,25 @@
-/* my font */
+/* fonts */
 @font-face {
   font-family: "Porter Sans Block";
   src: url("fonts/PorterSansBlock-Regular.ttf");
 }
+
+@font-face {
+  font-family: "Newsreader";
+  src: url("fonts/Newsreader.ttf");
+}
+
 * {
   box-sizing: border-box;
 }
+
 /* page */
 body {
   background-color: #e0fffb;
   color: #21005c;
-  font-family: New Century Schoolbook, TeX Gyre Schola, serif;
+  font-family: "Newsreader", serif;
   margin: 0;
+  overflow-x: hidden;   
 }
 .page {
   padding: 30px 40px 40px;
@@ -33,6 +41,7 @@ header, main {
   max-width: 900px;
   margin: auto;
 }
+
 /* menu */
 .site-name {
   text-align: center;
@@ -52,6 +61,7 @@ nav a {
 nav a:hover, nav a.active {
   text-decoration: underline;
 }
+
 /* headings */
 .site-name, h1, h2, h3 {
   font-family: "Porter Sans Block", sans-serif;
@@ -69,11 +79,13 @@ h1 {
 h2 {
   font-size: 45px;
 }
+
 /* divider lines */
 hr {
   border: 2px solid #f5b642;
   margin: 30px auto;
 }
+
 /* images */
 img {
   width: 100%;
@@ -95,6 +107,7 @@ img {
   display: block;
   margin: auto;
 }
+
 /* captions */
 .caption {
   text-align: center;
@@ -110,11 +123,13 @@ img {
 .caption .date-program {
   font-size: 24px;
 }
+
 /* footer */
 .footer, .about-footer {
   text-align: center;
   font-size: 20px;
 }
+
 /* about page */
 .about-row {
   display: flex;
@@ -128,6 +143,7 @@ img {
 .about-row img {
   width: 40%;
 }
+
 /* contact page */
 .contact-info {
   font-size: 30px;
@@ -136,6 +152,7 @@ img {
   color: #21005c;
   text-decoration: none;
 }
+
 /* animations */
 @keyframes fade {
   from {
@@ -148,10 +165,41 @@ img {
     transform: translateY(40px);
   }
 }
+
 /* phone layout */
 @media (max-width: 600px) {
-  h1 {
-    font-size: 36px;
+  .page {
+    padding: 25px;
+  }
+  .site-name {
+    font-size: 24px;
+  }
+  nav {
+    font-size: 20px;
+  }
+  h1, h2 {
+    font-size: 28px;
+  }
+  .caption h3 {
+    font-size: 24px;
+  }
+  .caption p, .about-text {
+    font-size: 18px;
+  }
+  .caption .date-program {
+    font-size: 20px;
+  }
+  .contact-info {
+    font-size: 22px;
+  }
+  .poster-pair {
+    flex-direction: column;
+  }
+  .poster {
+    width: 100%;
+  }
+  .poster img {
+    height: auto;
   }
   .about-row {
     flex-direction: column;
@@ -159,7 +207,6 @@ img {
   .about-row img {
     width: 100%;
   }
-  /* selfie goes above the text */
   .portrait {
     order: -1;
   }
